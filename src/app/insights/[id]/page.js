@@ -31,11 +31,11 @@ const fullBlogPosts = {
     author: "CyberFortress Threat Intel Team",
     content: (
       <>
-        <p>Human error remains the number one cause of data breaches globally. While traditional phishing emails were easy to spot—riddled with typos and strange requests—the landscape has evolved. Enter AI-generated spear phishing.</p>
+        <p>Human error remains the number one cause of data breaches globally. While traditional phishing emails were easy to spot, riddled with typos and strange requests, the landscape has evolved. Enter AI-generated spear phishing.</p>
         <h3 className="text-2xl font-bold text-slate-900 mt-8 mb-4">The Rise of Generative AI in Cybercrime</h3>
         <p>Attackers are now using advanced Large Language Models to scrape LinkedIn, company websites, and social media to craft hyper-personalized emails. These messages perfectly mimic the tone, vocabulary, and formatting of your CEO, vendors, or HR department.</p>
         <h3 className="text-2xl font-bold text-slate-900 mt-8 mb-4">Business Email Compromise (BEC)</h3>
-        <p>The goal is rarely to drop malware anymore. Instead, attackers use these flawless emails to execute Business Email Compromise (BEC) attacks—tricking employees into rerouting invoice payments or handing over critical login credentials to fake, cloned Microsoft 365 login pages.</p>
+        <p>The goal is rarely to drop malware anymore. Instead, attackers use these flawless emails to execute Business Email Compromise (BEC) attacks, tricking employees into rerouting invoice payments or handing over critical login credentials to fake, cloned Microsoft 365 login pages.</p>
         <h3 className="text-2xl font-bold text-slate-900 mt-8 mb-4">How to Fortify Your Human Firewall</h3>
         <p>Technology alone cannot stop social engineering. You must empower your staff:</p>
         <ul className="list-disc pl-6 space-y-2 mt-4">
